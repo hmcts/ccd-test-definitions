@@ -9,7 +9,8 @@
   "RetriesTimeoutURLPrintEvent" : "",
   "SecurityClassification" : "Public",
   "CallbackGetCaseUrl" : "",
-  "RetriesGetCaseUrl" : ""
+  "RetriesGetCaseUrl" : "",
+  "CaseTypesOrder" : 63
 }, {
   "LiveFrom" : "01/01/2017",
   "LiveTo" : "",
@@ -21,7 +22,8 @@
   "RetriesTimeoutURLPrintEvent" : "",
   "SecurityClassification" : "Public",
   "CallbackGetCaseUrl" : "",
-  "RetriesGetCaseUrl" : ""
+  "RetriesGetCaseUrl" : "",
+  "CaseTypesOrder" : 1
 }, {
   "LiveFrom" : "01/01/2017",
   "LiveTo" : "",
@@ -33,7 +35,8 @@
   "RetriesTimeoutURLPrintEvent" : "",
   "SecurityClassification" : "Public",
   "CallbackGetCaseUrl" : "",
-  "RetriesGetCaseUrl" : ""
+  "RetriesGetCaseUrl" : "",
+  "CaseTypesOrder" : 63
 }, {
   "LiveFrom" : "01/01/2017",
   "LiveTo" : "",
@@ -45,7 +48,8 @@
   "RetriesTimeoutURLPrintEvent" : "",
   "SecurityClassification" : "Public",
   "CallbackGetCaseUrl" : "",
-  "RetriesGetCaseUrl" : ""
+  "RetriesGetCaseUrl" : "",
+  "CaseTypesOrder" : 99
 }, {
   "LiveFrom" : "01/01/2017",
   "LiveTo" : "",

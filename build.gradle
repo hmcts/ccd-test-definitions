@@ -11,7 +11,7 @@ java {
     }
 }
 
-def buildNumber = System.getenv("RELEASE_VERSION")?.replace("refs/tags/", "") ?: "7.26.18_CCD-7762"
+def buildNumber = System.getenv("RELEASE_VERSION")?.replace("refs/tags/", "") ?: "7.26.19_CCD-7762"
 System.out.println('version = ' +  buildNumber)
 
 group 'com.github.hmcts'
@@ -195,7 +195,7 @@ publishing {
 wrapper.gradleVersion = '8.10'
 
 dependencies {
-    implementation group: 'com.github.hmcts', name: 'befta-fw', version: '9.2.13_CCD-7762'
+    implementation group: 'com.github.hmcts', name: 'befta-fw', version: '9.2.12'
 }
 // end::dependencies[]
 

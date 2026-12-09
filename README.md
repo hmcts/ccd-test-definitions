@@ -109,6 +109,26 @@ Deleting a version from Azure Artifacts does not make that version reusable.
 
 This library contains definition files in both Excel and JSON formats.
 
+### Optional CaseType fields
+
+The `CaseType` sheet in `GenericDefinitionFile.xlsx` and `BEFTA_Master_Definition.xlsx` includes
+the optional `CaseTypesOrder` column. Leave it blank when no value is configured; the imported value defaults to null.
+When populated, use a whole number from **1 to 99**, inclusive. Values need not be unique or consecutive.
+The shared templates include example values `63`, `1`, `63` and `99` for the first four case types,
+demonstrating nonconsecutive and repeated values. Remaining case types have blank spreadsheet cells
+and omit `CaseTypesOrder` from their JSON definitions.
+
+This candidate uses released BEFTA `9.2.12`. The CaseType JSON fixtures keep
+`CaseTypesOrder` as the final field in the first record and retain consistent field order.
+Later records can omit that final field when no order is configured.
+
+Definition Store enforces the optional whole-number range of 1–99. The shared converter
+does not validate that business rule. Its existing numeric truncation means invalid-value
+coverage must submit original XLSX data directly to Definition Store.
+
+After editing a source Excel file, update its corresponding JSON definition using the
+[definition conversion workflow](#testing-locally).
+
 Typically, CCD services under test will call [BEFTA Framework](https://github.com/hmcts/befta-fw) code in order to load
 and import this definition data before running the functional tests.
 
